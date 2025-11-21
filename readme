@@ -1,0 +1,313 @@
+ <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg bg-light sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">T.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home"><i class="fas fa-house"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects"><i class="fas fa-code"></i> Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certification"><i class="fas fa-certificate"></i> Certification</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="py-5">
+    <div class="container">
+      <h2><i class="fas fa-house"></i> Home</h2>
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h1>T. — Frontend Developer</h1>
+          <h4 class="text-primary">Specialized in React, UI/UX, and Web Performance</h4>
+          <p>Hi, I'm T., a passionate developer from Lagos. I build clean, responsive, and user-friendly web experiences. Welcome to my portfolio!</p>
+          <a href="cv.pdf" download class="btn btn-primary mt-3">Download CV</a>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="your-photo.jpg" alt="T.'s Profile Photo" class="img-fluid rounded-circle border border-primary" style="max-width: 200px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-5 bg-light">
+    <div class="container">
+      <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+
+      <div class="row mb-4">
+        <div class="col-md-2 text-center">
+          <img src="unilogo.jpg" alt="Institution Logo" class="img-fluid rounded">
+        </div>
+        <div class="col-md-10">
+          <h4>University of Lagos</h4>
+          <p><strong>Degree:</strong> B.Sc. in Computer Science</p>
+          <p><strong>Years:</strong> 2019 – 2023</p>
+        </div>
+      </div>
+
+      <div class="row mb-4">
+        <div class="col-md-2 text-center">
+          <img src="coursera-logo.png" alt="Coursera Logo" class="img-fluid rounded">
+        </div>
+        <div class="col-md-10">
+          <h4>Coursera</h4>
+          <p><strong>Certificate:</strong> Frontend Development Specialization</p>
+          <p><strong>Years:</strong> 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="py-5">
+    <div class="container">
+      <h2><i class="fas fa-briefcase"></i> Experience</h2>
+
+      <div class="row mb-4">
+        <div class="col-md-2 text-center">
+          <img src="technova-logo.png" alt="TechNova Logo" class="img-fluid rounded">
+        </div>
+        <div class="col-md-10">
+          <h4>Frontend Developer – TechNova</h4>
+          <p><strong>Duration:</strong> Jan 2023 – Present</p>
+          <p><strong>Description:</strong> Developed responsive web applications using React, collaborated with backend teams, and optimized UI performance.</p>
+        </div>
+      </div>
+
+      <div class="row mb-4">
+        <div class="col-md-2 text-center">
+          <img src="codelab-logo.png" alt="CodeLab Africa Logo" class="img-fluid rounded">
+        </div>
+        <div class="col-md-10">
+          <h4>Intern – CodeLab Africa</h4>
+          <p><strong>Duration:</strong> Jun 2022 – Dec 2022</p>
+          <p><strong>Description:</strong> Assisted in frontend development, learned Git workflows, and contributed to UI improvements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5 bg-light">
+    <div class="container">
+      <h2><i class="fas fa-code"></i> Projects</h2>
+
+      <div class="mb-4 border-start border-primary ps-3">
+        <h4>Weather App</h4>
+        <p><strong>Tech Stack:</strong> React, OpenWeather API, CSS</p>
+        <p><strong>Description:</strong> A responsive weather forecast app that fetches real-time data and displays location-based weather.</p>
+        <p>
+          <a href="#" class="link-primary">GitHub</a> |
+          <a href="#" class="link-primary">Live Demo</a>
+        </p>
+      </div>
+
+      <div class="mb-4 border-start border-primary ps-3">
+        <h4>Task Manager</h4>
+        <p><strong>Tech Stack:</strong> Node.js, Express, MongoDB</p>
+        <p><strong>Description:</strong> A full-stack task management system with user authentication and CRUD operations.</p>
+        <p>
+          <a href="#" class="link-primary">GitHub</a> |
+          <a href="#" class="link-primary">Live Demo</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+
+  CSS
+  /* Base Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #212529;
+  line-height: 1.6;
+}
+
+h2 i {
+  margin-right: 10px;
+  color: #fd7e14;
+}
+
+section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Home Section */
+#home h1 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+#home h4 {
+  font-size: 20px;
+  color: #fd7e14;
+}
+
+#home p {
+  font-size: 16px;
+  color: #555;
+}
+
+#home img {
+  max-width: 200px;
+  height: auto;
+  border-radius: 50%;
+  border: 4px solid #fd7e14;
+}
+
+.btn-primary {
+  background-color: #fd7e14;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #e96c0e;
+}
+
+/* Section Content Blocks (Excluding Home & Footer) */
+#education .row,
+#experience .row,
+#certification .row,
+#projects .border-start {
+  background-color: #ffffff;
+  border: 1px solid #adb5bd;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.8s ease-in;
+}
+
+/* Hover Effect */
+#education .row:hover,
+#experience .row:hover,
+#certification .row:hover,
+#projects .border-start:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(253, 126, 20, 0.3);
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Image Styling */
+#education img,
+#experience img,
+#certification img {
+  max-width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 2px solid #fd7e14;
+}
+
+/* Projects Section */
+#projects h4 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+#projects p {
+  margin-bottom: 8px;
+  color: #212529;
+}
+
+#projects a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #fd7e14;
+}
+
+#projects a:hover {
+  text-decoration: underline;
+  color: #212529;
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: #ffffff;
+  padding: 30px 0;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+footer a {
+  color: #ffffff;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #fd7e14;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  #home h1 {
+    font-size: 28px;
+  }
+
+  #home h4 {
+    font-size: 18px;
+  }
+
+  #home img {
+    margin-top: 20px;
+  }
+
+  nav .navbar-nav {
+    text-align: center;
+  }
+
+  #projects .border-start {
+    border-left: none !important;
+    border-top: 4px solid #fd7e14 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  section h2 {
+    font-size: 22px;
+  }
+
+  #home h1 {
+    font-size: 24px;
+  }
+
+  #home h4 {
+    font-size: 16px;
+  }
+
+  #home p {
+    font-size: 15px;
+  }
+
+  footer p {
+    font-size: 13px;
+  }
+}
